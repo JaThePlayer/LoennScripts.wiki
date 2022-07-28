@@ -19,6 +19,8 @@ This table needs to be returned by your script file
   fieldOrder:table -- list of strings, which define the order in which fields appear in the parameter edit window. Equivalent to fieldOrder for entities
   fieldInformation:table -- defines extra information for field validation. Equivalent to fieldInformation for entities
   ignoredFields:table -- defines which fields present in the script instance should be ignored by the parameter edit window. Equivalent to ignoredFields for entities
+  run:function(room, args, ctx) -- see documentation below
+  prerun:function(args, mode, ctx) -- see documentation below
 }
 ```
 
