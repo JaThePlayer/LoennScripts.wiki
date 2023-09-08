@@ -19,8 +19,10 @@ This table needs to be returned by your script file
   fieldOrder:table -- list of strings, which define the order in which fields appear in the parameter edit window. Equivalent to fieldOrder for entities
   fieldInformation:table -- defines extra information for field validation. Equivalent to fieldInformation for entities
   ignoredFields:table -- defines which fields present in the script instance should be ignored by the parameter edit window. Equivalent to ignoredFields for entities
+  useSelections:bool -- if true, makes the script tool render the current selections. In the future, the selections will also be accessible via the `ctx` table. New in 1.0.8
   run:function(room, args, ctx) -- see documentation below
   prerun:function(args, mode, ctx) -- see documentation below
+  draw:function() -- called each frame to draw additional things for your script via love2d. New in 1.0.8
 }
 ```
 
